@@ -1,4 +1,4 @@
-## Custom PHP Logging
+## Custom PHP Logging Inside CageFS
 I did some further research after things were not working how i expected them to, so I revered my original edits.  On Cloudlinux with cagefs and php selector installed, they have added a global php.ini that you can add directive to:
 `/etc/cl.selector/global_php.ini`
 
